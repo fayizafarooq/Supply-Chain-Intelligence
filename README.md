@@ -140,4 +140,167 @@ Key observations:
 - Golf Bags & Carts recorded the highest profit margin, at approximately 17.46%.
 - Strength Training had the lowest profit margin, at approximately 0.61%.
 
-The analysis highlights the importance of evaluating both total profit and profit margin when assessing category performance
+The analysis highlights the importance of evaluating both total profit and profit margin when assessing category performance.
+
+### 7. Individual Product Profitability
+
+Individual products were examined to identify high-performing and low-performing products.
+
+Key observations:
+
+- Products such as the Perfect Fitness Perfect Rip Deck recorded high order volumes.
+- Several products generated negative profit.
+- The Bushnell Pro X7 Jolt Slope Rangefinder had the lowest profit margin, at approximately -3.88%.
+- The SOLE E35 Elliptical recorded the largest total loss among the products examined.
+
+These findings highlight products that may require further investigation into pricing, discounting, and cost structures.
+
+### 8. Customer Segment Analysis
+
+The analysis compared order volumes and profitability across Consumer, Corporate, and Home Office segments.
+
+Key observations:
+
+- Consumer customers accounted for the highest order volume, with 93,504 orders.
+- The Consumer segment also generated the highest total profit.
+- Profit margins were relatively similar across all three customer segments.
+- Consumer recorded a margin of approximately 10.86%, followed by Corporate at 10.77% and Home Office at 10.59%.
+
+## Power BI Data Modelling
+
+The cleaned dataset was imported into Power BI and organised into a dimensional data model.
+
+The model consists of:
+
+- FactOrders: Contains order-level and transactional information.
+- DimProduct: Contains product-related information.
+- DimCustomer: Contains unique customer records.
+- DimGeography: Contains geographical information.
+- DimDate: Provides date-related attributes for time-based analysis.
+
+Relationships were established between the fact table and dimension tables to support interactive filtering and analysis.
+
+DAX measures were created to calculate key performance indicators, including:
+
+- Total Sales
+- Total Profit
+- Profit Margin
+- Total Orders
+- Average Profit per Order
+- Late Delivery Percentage
+- On-Time Delivery Percentage
+- Advance Delivery Percentage
+- Canceled Orders Percentage
+- Average Shipping Days
+- Average Shipping Delay
+
+## Power BI Dashboard
+
+The interactive Power BI report consists of three pages.
+
+### 1. Executive Overview
+
+Provides a high-level summary of overall supply chain performance through key performance indicators and visualisations.
+
+### 2. Shipping & Delivery Performance
+
+Focuses on shipping efficiency and delivery outcomes.
+
+Includes:
+- Delivery performance indicators.
+- Delivery status by shipping mode.
+- Late-delivery percentage by market.
+- Monthly late-delivery trends.
+- Average shipping delay by shipping mode.
+- Delivery status distribution.
+
+Interactive filters allow users to explore performance by year, market, and shipping mode.
+
+### 3. Sales & Profitability
+
+Examines sales and profit performance across products, categories, markets, and customer segments.
+
+Includes:
+- Total sales and profit indicators.
+- Profit margin analysis.
+- Sales and profit by product category.
+- Top 10 most profitable products.
+- Bottom 10 least profitable products.
+- Product performance table.
+
+Interactive filters allow users to explore results by product category, market, and customer segment.
+
+## Business Recommendations
+
+Based on the findings, the following areas could be considered for further investigation:
+
+1. **Review First Class and Second Class shipping performance:** Their high late-delivery rates suggest a need to investigate scheduling, carrier performance, and operational processes.
+
+2. **Investigate market-level delivery differences:** Markets with higher late-delivery rates could benefit from further analysis of regional logistics and fulfilment operations.
+
+3. **Review low and negative-profit products:** Pricing, discounting, and product-related costs should be examined to understand the reasons behind negative profitability.
+
+4. **Evaluate category profitability:** Business decisions should consider both total profit and profit margin rather than relying on sales volume alone.
+
+5. **Monitor monthly delivery trends:** Regular monitoring can help identify changes in delivery performance and areas requiring attention.
+
+6. **Maintain focus on customer segments:** Understanding differences in customer purchasing patterns can support more informed sales and profitability strategies.
+
+## Project Limitations
+
+- The analysis is based on the available historical dataset and may not reflect current supply chain conditions.
+- The dataset does not provide sufficient information to establish the operational causes of late deliveries.
+- Inventory availability, warehouse capacity, transportation costs, and carrier-level performance were not fully available for analysis.
+- The findings identify relationships and patterns but do not establish causation.
+- Business recommendations are based on the available data and would require further operational investigation before implementation.
+
+## Conclusion
+
+This project demonstrates how data analysis and business intelligence tools can be used to evaluate supply chain performance.
+
+Through data cleaning, exploratory analysis, data modelling, and interactive visualisation, the project identified patterns in sales, profitability, shipping efficiency, and delivery outcomes.
+
+The Power BI dashboard provides an interactive way to explore these findings and supports data-driven discussions around operational performance and business improvement.
+
+## Project Structure
+
+```text
+Supply-Chain-Intelligence/
+│
+├── data/
+│   └── supply_chain_cleaned.csv
+│
+├── notebooks/
+│   └── 01_data_exploration.ipynb
+│
+├── powerbi/
+│   └── Supply_Chain_Dashboard.pbix
+│
+├── screenshots/
+│   ├── executive_overview.png
+│   ├── shipping_delivery.png
+│   └── sales_profitability.png
+│
+└── README.md
+```
+
+## Project Deliverables
+
+- Cleaned supply chain dataset.
+- Jupyter Notebook containing data preparation and exploratory analysis.
+- Power BI dashboard with three interactive report pages.
+- Project documentation and key business findings.
+
+## Skills Demonstrated
+
+- Data Cleaning and Preparation
+- Exploratory Data Analysis
+- Python
+- Pandas
+- Data Modelling
+- Power BI
+- DAX
+- Data Visualisation
+- Business Intelligence
+- Analytical Thinking
+- Business Insight Generation
